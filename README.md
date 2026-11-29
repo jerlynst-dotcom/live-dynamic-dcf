@@ -4,8 +4,6 @@ An interactive equity valuation app. Pick a stock, adjust the assumptions, and t
 
 **Live app:** https://live-dynamic-dcf-7zbhl8bubrk55wqosk4o2q.streamlit.app/
 
-![App screenshot](docs/screenshot.png)
-
 ## What it does
 
 - **Values a company from its cash flows.** Builds five years of unlevered free cash flow (EBIT after tax, plus D&A, minus CapEx and working capital), adds a Gordon-growth terminal value, discounts with the mid-year convention, and bridges enterprise value to a value per share.
