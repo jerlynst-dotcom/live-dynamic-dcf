@@ -4,7 +4,7 @@ An interactive equity valuation app. Pick a stock, adjust the assumptions, and t
 
 **Live app:** https://live-dynamic-dcf.streamlit.app/
 
-<a href="https://live-dynamic-dcf-7zbhl8bubrk55wqosk4o2q.streamlit.app/"><img width="947" height="347" alt="App screenshot" src="https://github.com/user-attachments/assets/7ee08c92-7293-444d-a692-8760ee939bd0" /></a>
+<a href="https://live-dynamic-dcf.streamlit.app/"><img width="947" height="347" alt="App screenshot" src="https://github.com/user-attachments/assets/7ee08c92-7293-444d-a692-8760ee939bd0" /></a>
 
 ## What it does
 
