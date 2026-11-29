@@ -32,4 +32,4 @@ streamlit run app.py
 - Peer multiples are trailing figures applied to fiscal-year metrics, so the timing does not match exactly.
 - The cached filing figures go out of date after each annual report and need updating by hand.
 
-Educational project, not investment advice.
+*This is strictly an educational project, not an investment advice.*
